@@ -33,7 +33,7 @@
 --   SV.contributorId = random ID for sharing data later (no relation to the @account)
 --   source = { name, kind, lang, loots, gold, targetType, last, type, lock, collective, digs, sets = {}, items = {}, cats = {} }
 --     lock       = lock quality of a locked container (1 simple ... 4 master, SI_LOCKQUALITY<n>)
---     lang       = client language of the name (since 0.4.1; missing in older sources)
+--     lang       = client language of the name (since 0.5.0; missing in older sources)
 --     collective = collective record (stolen loose items of the zone, key LOOSE_THEFT_KEY)
 --     digs       = { [antiquityId] = count } for dig sites (the antiquity itself is not counted as loot)
 --     items[itemId] = Stat + cat (every find; "lead:<antiquityId>" or "n:<name>" for non-items)
@@ -62,7 +62,7 @@ local LOCK_VALID_MS      = 60000 -- ms after "Unlock" in which the loot window s
 -- -----------------------------------------------------------------------------
 -- WhatDropsHere is the addon's only global variable (created in lang/en.lua)
 local WDH = WhatDropsHere
-WDH.VERSION = "0.4.0-beta"  -- same as "## Version" in the manifest
+WDH.VERSION = "0.5.0-beta"  -- same as "## Version" in the manifest
 local CAT = WDH.Categories
 local WDH_STRINGS, WDH_SLOT_NAMES, WDH_CAT_NAMES = WDH.L, WDH.SLOT_NAMES, WDH.CAT_NAMES
 

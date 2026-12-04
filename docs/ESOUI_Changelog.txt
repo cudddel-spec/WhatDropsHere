@@ -1,3 +1,12 @@
+[size=4][b]0.5.0-beta[/b] (2026-12-04)[/size]
+[list]
+[*][b]Locked chests per lock difficulty.[/b] Chests you have to pick are now recorded separately per lock: "Chest (Simple)", "Chest (Intermediate)", "Chest (Advanced)", "Chest (Master)" (names as the game shows them). The crosshair shows the statistics of the matching difficulty before you open the chest. Unlocked chests (e.g. after a Dark Anchor) stay "Chest". This also applies to other locked containers such as safeboxes.
+[*][color=#FF6666][b]Data loss:[/b][/color] Your existing "Chest" entries mix all kinds of chests and cannot be split. They are deleted on the first login after the update. Older entries of other locked containers (e.g. safeboxes) stay visible with /wdh_zone but are no longer shown at the crosshair.
+[*][b]Reopened sources are now really detected.[/b] If you leave something in a chest or corpse and open it again, the leftovers were counted a second time: the game gives the loot new IDs when it is reopened, so the old detection never worked. Now a source counts as reopened if it has the same name, is opened within ten minutes and at most eight meters away, has no gold and contains exactly the leftovers of last time. This also works for picked chests, which are unlocked the second time.
+[*]Resource nodes that take long to harvest (e.g. iron ore on low-level characters without the champion perk) were recorded as chests and containers. Existing wrong entries are corrected automatically the next time you harvest them.
+[*]Preparation for shared community data: new sources store the client language of their name, plus a random ID per server and account with no relation to your @account. Nothing is sent anywhere; the data stays in your SavedVariables.
+[/list]
+
 [size=4][b]0.4.0-beta[/b] (2026-11-22)[/size]
 [list]
 [*][b]Dig sites.[/b] The bonus loot of successful excavations (treasures, gear, style materials, gold, leads) is now recorded per dig site and zone and shown at the crosshair when you aim at a dig site. The antiquity itself is not counted as loot, failed excavations are not counted. New display threshold "Dig sites" in the menu.
@@ -26,6 +35,21 @@
 First public beta.
 
 [size=3][b]Deutsch[/b][/size]
+
+[b]0.5.0-beta[/b] (04.12.2026)
+[list]
+[*][b]Verschlossene Truhen je Schwierigkeitsgrad.[/b] Truhen, die man aufschließen muss, werden getrennt nach Schloss erfasst: „Truhe (einfach)“, „Truhe (durchschnittlich)“, „Truhe (schwer)“, „Truhe (meisterhaft)“. Die Anzeige am Fadenkreuz zeigt schon vor dem Öffnen die Statistik der passenden Stufe. Unverschlossene Truhen (z. B. nach einem Dunklen Anker) bleiben „Truhe“. Gilt auch für andere verschlossene Behälter wie Tresore.
+[*][color=#FF6666][b]Datenverlust:[/b][/color] Die bisherigen Einträge „Truhe“ mischen alle Arten von Truhen und lassen sich nicht aufteilen. Sie werden beim ersten Einloggen nach dem Update gelöscht. Ältere Einträge anderer verschlossener Behälter (z. B. Tresore) bleiben mit /wdh_zone sichtbar, erscheinen aber nicht mehr am Fadenkreuz.
+[*][b]Erneut geöffnete Quellen werden jetzt wirklich erkannt.[/b] Ließ man in einer Truhe oder Leiche etwas liegen und öffnete sie wieder, wurden die Reste ein zweites Mal gezählt: Das Spiel vergibt beim erneuten Öffnen neue Kennungen für die Beute, die bisherige Erkennung griff deshalb nie. Jetzt gilt eine Quelle als erneut geöffnet, wenn sie denselben Namen hat, innerhalb von zehn Minuten und höchstens acht Meter entfernt geöffnet wird, kein Gold enthält und genau die Reste vom letzten Mal. Das klappt auch bei geknackten Truhen, die beim zweiten Mal unverschlossen sind.
+[*]Rohstoffvorkommen mit langem Abbau (z. B. Eisenerz bei niedrigstufigen Charakteren ohne Championspunkte-Perk) wurden als Truhen und Behälter erfasst. Falsche Einträge werden beim nächsten Abbau automatisch korrigiert.
+[*]Vorbereitung für Gemeinschaftsdaten: Neue Quellen speichern die Client-Sprache ihres Namens, dazu eine zufällige Kennung je Server und Account ohne Bezug zum @Account. Es wird nichts gesendet; die Daten bleiben in den SavedVariables.
+[/list]
+
+[b]0.4.0-beta[/b] (22.11.2026)
+[list]
+[*][b]Ausgrabungsstätten.[/b] Der Beifang gelungener Ausgrabungen (Plunder, Ausrüstung, Stilmaterial, Gold, Spuren) wird je Ausgrabungsstätte und Zone gezählt und am Fadenkreuz angezeigt. Die Antiquität selbst zählt nicht als Beute, misslungene Ausgrabungen zählen nicht. Eigene Anzeige-Schwelle „Ausgrabungsstätten“ im Menü.
+[*]Spuren erscheinen als „Spur: <Antiquität>“ (z. B. „Spur: Thron des Kluftkönigs“). Vorher stand nur der Name der Antiquität da, als hätte die Quelle das Möbelstück selbst gegeben.
+[/list]
 
 [b]0.3.1-beta[/b] (08.11.2026)
 [list]

@@ -1,6 +1,6 @@
 # Änderungen
 
-## Unveröffentlicht
+## 0.5.0-beta (04.12.2026)
 
 - **Verschlossene Truhen je Schwierigkeitsgrad.** Truhen, die man aufschließen muss, werden getrennt nach Schloss
   erfasst: „Truhe (einfach)“, „Truhe (durchschnittlich)“, „Truhe (schwer)“, „Truhe (meisterhaft)“. Die Anzeige am

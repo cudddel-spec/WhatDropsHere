@@ -4,7 +4,7 @@
 
 [i]English: Remembers what every loot source (resource nodes, containers, corpses, critters, dig sites, pickpocketing, theft) has dropped for you so far and shows it next to the crosshair. English and German texts.[/i]
 
-[color=#FF6666][b]Beta – Daten müssen eventuell gelöscht werden:[/b] Solange What Drops Here? in der Beta ist, kann sich noch ändern, wie Quellen und Beute eingeordnet werden – zum Beispiel werden eingefangene Kleintiere derzeit als Feinde erfasst, und die Truhen am Dunklen Anker landen bei den gewöhnlichen Truhen der Zone. Bereits gesammelte Daten lassen sich nicht immer nachträglich korrigieren. Ein Update kann dann empfehlen, alle Daten zu löschen ([b]/wdh_reset ja[/b]), um saubere Statistiken zu bekommen. Das steht dann immer deutlich in den Änderungen. Ab Version 1.0 bleibt die Datenbank stabil.[/color]
+[color=#FF6666][b]Beta – Daten müssen eventuell gelöscht werden:[/b] Solange What Drops Here? in der Beta ist, kann sich noch ändern, wie Quellen und Beute eingeordnet werden – zum Beispiel werden eingefangene Kleintiere derzeit als Feinde erfasst (für Version 0.5.0 mussten die alten Truhen-Einträge gelöscht werden, um Truhen nach Schloss zu trennen). Bereits gesammelte Daten lassen sich nicht immer nachträglich korrigieren. Ein Update kann dann empfehlen, alle Daten zu löschen ([b]/wdh_reset ja[/b]), um saubere Statistiken zu bekommen. Das steht dann immer deutlich in den Änderungen. Ab Version 1.0 bleibt die Datenbank stabil.[/color]
 
 Merkt sich, was dir jede Beutequelle bisher gegeben hat, und zeigt es neben dem Fadenkreuz an – bevor du plünderst.
 
@@ -13,7 +13,7 @@ Eine vollständige Loot-Tabelle wie in anderen Spielen gibt es in ESO nicht: Fas
 [size=4][b]Was erfasst wird[/b][/size]
 [list]
 [*][b]Rohstoffvorkommen[/b] mit Hauptrohstoff und Beifang (Kernholz, Stilmaterial, Härtungsmittel …)
-[*][b]Truhen und Behälter[/b]: Truhen, Säcke, Fässer, Kisten, Rucksäcke
+[*][b]Truhen und Behälter[/b]: Truhen, Säcke, Fässer, Kisten, Rucksäcke; verschlossene Truhen getrennt nach Schloss („Truhe (einfach)“ … „Truhe (meisterhaft)“)
 [*][b]Leichen[/b] von Gegnern, Tieren und NPCs
 [*][b]Kleintiere[/b], die du mit „Nehmen" einsammelst
 [*][b]Taschendiebstahl[/b] und [b]Diebstahl[/b] aus fremden Behältern – getrennt gespeichert
@@ -48,6 +48,7 @@ Jeder Fund wird mit Item-ID und Kategorie gespeichert, pro Quelle und Zone, für
 [*][b]Flächenplündern:[/b] Fasst das Spiel mehrere Leichen in einem Lootfenster zusammen, nennt es nur einen Namen. Solche Plünderungen werden getrennt als „Sammelplünderung" gespeichert und verfälschen die Einzelquellen nicht. Für genaue Zahlen pro Gegner: Flächenplündern in den Spieleinstellungen abschalten.
 [*][b]Nicht jeder Gegner[/b] wird vom Spiel unter dem Fadenkreuz erkannt; dann bleibt die Anzeige leer.
 [*][b]Gleichnamige Quellen[/b] einer Zone werden zusammengefasst – gewollt, so entsteht die Statistik.
+[*]Lässt du Beute in einer Quelle liegen und öffnest sie erneut, werden die Reste nicht doppelt gezählt – sofern du sie innerhalb von zehn Minuten wieder öffnest und nur die Reste darin liegen.
 [*][b]Normal und Veteran[/b] werden in Verliesen und Prüfungen noch nicht unterschieden.
 [*]Gespeichert wird beim Ausloggen, bei /reloadui und beim normalen Beenden – nicht bei einem Absturz.
 [*]Quellen werden unter ihrem Namen in der Client-Sprache gespeichert; Daten verschiedener Client-Sprachen mischen sich nicht.

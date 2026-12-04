@@ -10,14 +10,14 @@ ESO has no fixed loot tables like other games: almost every source can drop almo
 
 [i]Example: after looting a few Alit, you can see at a glance that leather drops in about 80 % of them – handy when you plan where to farm materials.[/i]
 
-[color=#FF6666][b]Beta – your data may need a reset:[/b] While What Drops Here? is in beta, the way sources and loot are sorted can still change – for example critters you catch are currently recorded as enemies, and Dark Anchor reward chests end up together with ordinary overland chests. Data you have already collected cannot always be corrected afterwards. An update may then ask you to delete all collected data ([b]/wdh_reset yes[/b]) to get clean statistics. The changelog will always say so clearly. With version 1.0 the database becomes stable.[/color]
+[color=#FF6666][b]Beta – your data may need a reset:[/b] While What Drops Here? is in beta, the way sources and loot are sorted can still change – for example critters you catch are currently recorded as enemies (version 0.5.0 had to delete the old chest entries to split chests by lock difficulty). Data you have already collected cannot always be corrected afterwards. An update may then ask you to delete all collected data ([b]/wdh_reset yes[/b]) to get clean statistics. The changelog will always say so clearly. With version 1.0 the database becomes stable.[/color]
 
 [color=#FFAA00][b]Languages:[/b] English and German. Other client languages show English texts; tracking works with every client language.[/color]
 
 [size=4][b]What is tracked[/b][/size]
 [list]
 [*][b]Resource nodes[/b] – main material and bonus finds (furnishing materials, style materials, tempers …)
-[*][b]Chests and containers[/b] – chests, sacks, barrels, crates, backpacks
+[*][b]Chests and containers[/b] – chests, sacks, barrels, crates, backpacks; locked chests separately per lock difficulty ("Chest (Simple)" … "Chest (Master)")
 [*][b]Corpses[/b] of enemies, animals and NPCs
 [*][b]Critters[/b] you pick up with "Take" (insects, jellyfish, moths …)
 [*][b]Pickpocketing[/b] and [b]theft[/b] from owned containers – stored separately
@@ -52,6 +52,7 @@ Every find is stored with its item ID and category, per source and zone, for all
 [*][b]AoE looting:[/b] If the game combines several corpses into one loot window, it only reports one name. Such loots are stored separately as "group loot" and do not distort the statistics of single sources. For exact numbers per enemy, turn off AoE looting in the game settings.
 [*][b]Not every enemy[/b] is recognized by the game under the crosshair; for those, the display stays empty.
 [*][b]Sources with the same name[/b] in one zone are combined – that is intended, it is how the statistics are built.
+[*]If you leave loot in a source and open it again, the leftovers are not counted twice – as long as you reopen it within ten minutes and nothing but the leftovers is in it.
 [*][b]Sources are stored by name in your client language[/b], so data from different client languages does not mix.
 [*][b]Normal and veteran[/b] are not yet distinguished in dungeons and trials.
 [*]Data is saved on logout, /reloadui and a normal exit – not if the game crashes.
