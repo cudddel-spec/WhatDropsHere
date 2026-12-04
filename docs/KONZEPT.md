@@ -102,10 +102,13 @@ dann `…_BONUS_LOOT_UNEARTHED` / `…_ANTIQUITY_UNEARTHED` je Fund, `…_GAME_O
 MSAL kann so eingestellt werden, dass nur ein Teil automatisch genommen wird; der Rest bleibt im Lootfenster.
 Schließt man es und öffnet dieselbe Leiche/Truhe erneut, würde dieselbe Beute ein zweites Mal gezählt.
 
-- Die `lootId`s der letzten Lootfenster-Sitzung werden gemerkt.
-- Öffnet man danach eine Quelle mit demselben Namen und tauchen dort bekannte `lootId`s auf, gilt sie als erneut geöffnet:
-  bekannte Einträge und Gold werden nicht erneut gezählt. Ohne neue Einträge wird gar nichts gespeichert (Debug: „erneut geöffnet").
-- Zwei verschiedene Leichen mit gleichem Namen werden weiterhin getrennt gezählt, weil ihre `lootId`s verschieden sind.
+- ~~Die `lootId`s der letzten Lootfenster-Sitzung werden gemerkt.~~ Test 04.12.2026: Beim erneuten Öffnen vergibt das
+  Spiel **neue** `lootId`s (Truhe: 5, 6, 7 → 8, 9). Die Erkennung über `lootId`s griff also nie.
+- Seit 04.12.2026: Gemerkt werden die **Reste** beim Schließen (Item-Link und Menge), Ort und Zeit.
+  Erneut geöffnet = gleicher Name (bei geknackten Truhen ohne `#lock<n>`), höchstens 10 Minuten und 8 m entfernt,
+  kein Gold und **genau** dieselben Reste. Dann wird gar nichts gespeichert (Debug: „erneut geöffnet").
+- Eine andere Quelle gleichen Namens wird gezählt, sobald sich ihr Inhalt von den Resten unterscheidet. Fehlerfall:
+  zwei gleichnamige Leichen dicht beieinander, die zweite enthält genau die Reste der ersten.
 - Einschränkung: Erkannt wird nur die **zuletzt** geöffnete Quelle. A öffnen, B öffnen, zurück zu A → A zählt doppelt.
 
 ### Flächenplündern (AoE-Loot)
@@ -439,8 +442,12 @@ Was sich nachträglich korrigieren lässt und was nicht:
 Offene Entscheidungen (vor 1.0):
 - [ ] **Kleintiere mit „Einfangen"** (Fleischfliegen): öffnen ein Lootfenster und gelten als Monster → `enemy`.
       Sollen `other` sein. Erkennung prüfen (Aktion, Unit-Typ, Lootfenster-Ziel).
-- [ ] **Truhen am Dunklen Anker / Weltereignissen** vs. gewöhnliche Truhen: gleicher Name „Truhe", gleicher Schlüssel.
-      Eigener Schlüssel nötig (z. B. Truhe kurz nach Ankerende oder Ziel ohne Namen im Lootfenster).
+- [x] **Truhen am Dunklen Anker / Weltereignissen** vs. gewöhnliche Truhen (04.12.2026): Verschlossene Truhen
+      („Aufschließen“, `ADDITIONAL_INTERACT_INFO_LOCKED`, Kontext = Schloss 1 einfach … 4 meisterhaft, im Spiel
+      geprüft) bekommen den Schlüssel `truhe#lock<n>`. Unverschlossene Truhen („Benutzen“, `Info=0`, z. B. am Dunklen
+      Anker in Grünschatten) bleiben `truhe`. Alte gemischte Einträge `truhe`/`chest` werden gelöscht (Datenversion 4).
+      Schatzkarten-Truhen heißen „Versteckter Schatz“ und sind dadurch eigene Quellen.
+      Erneut geöffnete geknackte Truhe: „Benutzen“ ohne Schloss, wird über die Reste erkannt.
 - [ ] **Normal / Veteran** in Verliesen und Prüfungen: gleiche Zonen-ID. `GetCurrentZoneDungeonDifficulty()` mitspeichern?
 - [ ] **Position für die Heatmap:** muss ab dem ersten Tag mitgespeichert werden, sonst gibt es nur Daten ab Einführung
       (kein Fehler, aber keine Historie). Grobes Raster pro Karte reicht, Größe der SavedVariables beachten.
@@ -470,7 +477,7 @@ Offene Entscheidungen (vor 1.0):
       Wohin fallen Kleintiere mit Lootfenster (Zunderfliege)?
 - [ ] Taschendiebstahl noch nicht getestet.
 - [ ] Diebstahl aus fremden Behältern: Erscheint `[Diebstahl]` bzw. `Art=theft`? Auch beim Stehlen einzelner Gegenstände ohne Lootfenster?
-- [ ] Erneut geöffnete Quelle: Bleiben die `lootId`s beim zweiten Öffnen gleich? (Debug muss „erneut geöffnet" zeigen.)
+- [x] Erneut geöffnete Quelle: Bleiben die `lootId`s beim zweiten Öffnen gleich? Nein (04.12.2026), Erkennung über die Reste.
 - [ ] Lebende Ziele: Erscheint die Anzeige beim Anvisieren? Welche Gegner werden nicht erkannt (vgl. CompanionRapportCooldown)?
 - [ ] Fadenkreuz: Stimmt der Name am Fadenkreuz mit dem Namen im Lootfenster überein (z. B. bei Leichen)?
 - [ ] **Rucksack** („Nehmen") wurde nicht erfasst. Vermutung: Lootfenster ohne Namen der Quelle → Sitzung wurde stillschweigend verworfen.
