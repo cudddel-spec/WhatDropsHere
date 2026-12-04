@@ -47,6 +47,7 @@ local LOOSE_THEFT_KEY    = "#loose#theft"  -- collective record per zone for sto
 local RECEIVED_GRACE_MS  = 2000  -- ms after LOOT_CLOSED in which LOOT_RECEIVED still belongs to the session
 local SESSION_TIMEOUT_MS = 5000  -- ms without LOOT_UPDATED after which a session without LOOT_CLOSED is saved
 local INTERACT_VALID_MS  = 3000  -- ms after the interaction in which loot without a loot window is assigned to it
+local TYPE_VALID_MS      = 10000 -- ms after the interaction in which its type still decides the source type (harvesting ore can take longer than 3 s)
 local DIRECT_COMMIT_MS   = 1000  -- ms after the last item after which a session without a loot window is saved
 local INTERACT_POLL_MS   = 100   -- poll interval for the interaction type after pressing E
 
@@ -313,7 +314,7 @@ end
 --   excavation -> dig sites (bonus loot of the excavation, without the antiquity itself)
 
 local function IsRecentInteraction(name)
-    return WDH_Interact.name == name and Now() - WDH_Interact.at <= INTERACT_VALID_MS
+    return WDH_Interact.name == name and Now() - WDH_Interact.at <= TYPE_VALID_MS
 end
 
 local function DetermineSourceType(name, kind)
@@ -704,7 +705,7 @@ local function PollInteractionType()
     if itype ~= INTERACTION_NONE and itype ~= INTERACTION_LOOT and not WDH_Interact.itype then
         WDH_Interact.itype = itype
     end
-    if WDH_Interact.itype or Now() - WDH_Interact.at > INTERACT_VALID_MS then
+    if WDH_Interact.itype or Now() - WDH_Interact.at > TYPE_VALID_MS then
         EVENT_MANAGER:UnregisterForUpdate(ADDON_NAME .. "_InteractType")
     end
 end

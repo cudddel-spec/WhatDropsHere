@@ -5,6 +5,9 @@
 - Vorbereitung für geteilte Daten (Gemeinschaftsdaten, siehe `docs/KONZEPT.md`): Neue Quellen speichern die
   Client-Sprache, in der ihr Name erfasst wurde. Dazu eine zufällige Kennung je Server und Account, die keinen Bezug
   zum @Account hat. Es wird nichts gesendet; die Daten bleiben wie bisher nur in den SavedVariables.
+- Rohstoffvorkommen mit langem Abbau (z. B. Eisenerz) wurden als „Truhen und Behälter“ erfasst, weil das Lootfenster
+  erst nach mehr als drei Sekunden aufging. Die Art der Interaktion gilt jetzt zehn Sekunden lang. Bereits falsch
+  erfasste Vorkommen werden beim nächsten Abbau automatisch korrigiert.
 
 ## 0.4.0-beta (22.11.2026)
 
