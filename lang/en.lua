@@ -24,6 +24,7 @@ local WDH_STRINGS = {
     DEBUG_REOPEN        = "%s reopened, only known leftovers - not counted again.",
     DEBUG_NO_NAME       = "Loot without a source name discarded:",
     -- %s = action, %s = target
+    DEBUG_INTERACT_DIALOG = "%s opens a dialog: no loot source",
     DEBUG_INTERACT      = "Interaction: %s - %s |cAAAAAA(info=%s, context=%s, unit=%s)|r",
     -- %s = item link, %d = count, %s = source of the open loot window
     DEBUG_DURING_WINDOW = "Loot during loot window, but not in its list (not counted): %s x%d (window: %s)",

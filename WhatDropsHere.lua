@@ -777,6 +777,12 @@ local function PollInteractionType()
     local itype = GetInteractionType()
     if itype ~= INTERACTION_NONE and itype ~= INTERACTION_LOOT and not WDH_Interact.itype then
         WDH_Interact.itype = itype
+        -- A dialog (e.g. the delivery crate of crafting writs) is no loot source: loot right after it
+        -- comes from elsewhere (reward containers opened from the inventory by a writ addon)
+        if itype == INTERACTION_CONVERSATION or itype == INTERACTION_QUEST then
+            dbg(string.format(WDH_STRINGS.DEBUG_INTERACT_DIALOG, tostring(WDH_Interact.name)))
+            WDH_Interact.name = nil
+        end
     end
     if WDH_Interact.itype or Now() - WDH_Interact.at > TYPE_VALID_MS then
         EVENT_MANAGER:UnregisterForUpdate(ADDON_NAME .. "_InteractType")

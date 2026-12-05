@@ -29,6 +29,7 @@ Override(WDH_STRINGS, {
     DEBUG_REOPEN        = "%s erneut geöffnet, nur bekannte Reste - nicht erneut gezählt.",
     DEBUG_NO_NAME       = "Plünderung ohne Namen der Quelle verworfen:",
     -- %s = action, %s = target
+    DEBUG_INTERACT_DIALOG = "%s öffnet einen Dialog: keine Beutequelle",
     DEBUG_INTERACT      = "Interaktion: %s - %s |cAAAAAA(Info=%s, Kontext=%s, Einheit=%s)|r",
     -- %s = item link, %d = count, %s = source of the open loot window
     DEBUG_DURING_WINDOW = "Beute während Lootfenster, aber nicht in dessen Liste (nicht gezählt): %s x%d (Fenster: %s)",
