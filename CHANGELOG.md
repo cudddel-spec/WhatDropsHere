@@ -4,8 +4,8 @@
 
 - **Handwerksaufträge:** Öffnete ein Addon (z. B. SimpleDailyCraft) die Belohnungspakete gleich nach der Abgabe, landete
   deren Inhalt bei der Lieferkiste („Schmiedelieferung“ usw.). Interaktionen, die einen Dialog öffnen, gelten jetzt
-  nicht mehr als Beutequelle. Pakete, die ein Addon sofort leert, werden vorerst nicht gezählt (das Lootfenster nennt
-  keinen Namen). Von Hand geöffnete Pakete werden wie bisher unter ihrem Namen erfasst.
+  nicht mehr als Beutequelle. Pakete, die ein Addon sofort leert, liefern im Lootfenster keinen Namen: Sie werden jetzt
+  unter dem Namen des Behälters erfasst, der kurz vorher im Inventar benutzt wurde (wie von Hand geöffnete Pakete).
 
 ## 0.5.0-beta (04.12.2026)
 

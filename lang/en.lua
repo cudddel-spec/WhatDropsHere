@@ -22,6 +22,7 @@ local WDH_STRINGS = {
     DEBUG_NEW_TARGET    = "New target without LOOT_CLOSED in between, previous session saved.",
     -- %s = source
     DEBUG_REOPEN        = "%s reopened, only known leftovers - not counted again.",
+    DEBUG_FROM_CONTAINER = "  |cAAAAAAsource name from the container used in the backpack: %s|r",
     DEBUG_NO_NAME       = "Loot without a source name discarded:",
     -- %s = action, %s = target
     DEBUG_INTERACT_DIALOG = "%s opens a dialog: no loot source",

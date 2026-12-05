@@ -27,6 +27,7 @@ Override(WDH_STRINGS, {
     DEBUG_NEW_TARGET    = "Neues Ziel ohne LOOT_CLOSED dazwischen, vorherige Sitzung abgeschlossen.",
     -- %s = source
     DEBUG_REOPEN        = "%s erneut geöffnet, nur bekannte Reste - nicht erneut gezählt.",
+    DEBUG_FROM_CONTAINER = "  |cAAAAAAName der Quelle vom benutzten Behälter im Inventar: %s|r",
     DEBUG_NO_NAME       = "Plünderung ohne Namen der Quelle verworfen:",
     -- %s = action, %s = target
     DEBUG_INTERACT_DIALOG = "%s öffnet einen Dialog: keine Beutequelle",
