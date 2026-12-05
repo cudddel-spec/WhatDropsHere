@@ -55,7 +55,7 @@ Jeder Fund wird mit Item-ID und Kategorie gespeichert, pro Quelle und Zone, für
 [/list]
 
 [size=4][b]Getestet mit[/b][/size]
-Much Smarter AutoLoot, Smarter AutoLoot. Erfasst wird, was eine Quelle [i]angeboten[/i] hat – die Filter deines Auto-Loot-Addons verfälschen die Statistik nicht.
+Much Smarter AutoLoot, Smarter AutoLoot; für Handwerksaufträge SimpleDailyCraft und Dolgubon's Lazy Writ Crafter. Erfasst wird, was eine Quelle [i]angeboten[/i] hat – die Filter deines Auto-Loot-Addons verfälschen die Statistik nicht.
 
 [size=4][b]Geplant[/b][/size]
 [list]

@@ -1,6 +1,6 @@
 # Änderungen
 
-## Unveröffentlicht
+## 0.5.1-beta (05.12.2026)
 
 - **Handwerksaufträge:** Öffnete ein Addon (z. B. SimpleDailyCraft) die Belohnungspakete gleich nach der Abgabe, landete
   deren Inhalt bei der Lieferkiste („Schmiedelieferung“ usw.). Interaktionen, die einen Dialog öffnen, gelten jetzt

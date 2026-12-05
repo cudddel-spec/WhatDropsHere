@@ -1,3 +1,8 @@
+[size=4][b]0.5.1-beta[/b] (2026-12-05)[/size]
+[list]
+[*][b]Crafting writs:[/b] If an addon (e.g. SimpleDailyCraft) opened the reward boxes right after turning in a writ, their contents were recorded for the delivery crate ("Blacksmith Delivery" etc.). Interactions that open a dialog no longer count as loot sources. Boxes that an addon empties at once are now recorded under the name of the box just used from your inventory – the same as if you had opened them yourself. Thanks for the report!
+[/list]
+
 [size=4][b]0.5.0-beta[/b] (2026-12-04)[/size]
 [list]
 [*][b]Locked chests per lock difficulty.[/b] Chests you have to pick are now recorded separately per lock: "Chest (Simple)", "Chest (Intermediate)", "Chest (Advanced)", "Chest (Master)" (names as the game shows them). The crosshair shows the statistics of the matching difficulty before you open the chest. Unlocked chests (e.g. after a Dark Anchor) stay "Chest". This also applies to other locked containers such as safeboxes.
@@ -35,6 +40,11 @@
 First public beta.
 
 [size=3][b]Deutsch[/b][/size]
+
+[b]0.5.1-beta[/b] (05.12.2026)
+[list]
+[*][b]Handwerksaufträge:[/b] Öffnete ein Addon (z. B. SimpleDailyCraft) die Belohnungspakete gleich nach der Abgabe, landete deren Inhalt bei der Lieferkiste („Schmiedelieferung“ usw.). Interaktionen, die einen Dialog öffnen, gelten nicht mehr als Beutequelle. Pakete, die ein Addon sofort leert, werden jetzt unter dem Namen des gerade im Inventar benutzten Pakets erfasst – wie von Hand geöffnete. Danke für die Rückmeldung!
+[/list]
 
 [b]0.5.0-beta[/b] (04.12.2026)
 [list]

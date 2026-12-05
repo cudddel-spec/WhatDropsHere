@@ -59,7 +59,7 @@ Every find is stored with its item ID and category, per source and zone, for all
 [/list]
 
 [size=4][b]Tested with[/b][/size]
-Much Smarter AutoLoot and Smarter AutoLoot. The addon records what a source [i]offered[/i], not just what you picked up – so the filters of your auto-loot addon do not distort the statistics.
+Much Smarter AutoLoot and Smarter AutoLoot; for crafting writs SimpleDailyCraft and Dolgubon's Lazy Writ Crafter. The addon records what a source [i]offered[/i], not just what you picked up – so the filters of your auto-loot addon do not distort the statistics.
 
 [size=4][b]Planned[/b][/size]
 [list]

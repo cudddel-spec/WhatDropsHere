@@ -63,7 +63,7 @@ local LOCK_VALID_MS      = 60000 -- ms after "Unlock" in which the loot window s
 -- -----------------------------------------------------------------------------
 -- WhatDropsHere is the addon's only global variable (created in lang/en.lua)
 local WDH = WhatDropsHere
-WDH.VERSION = "0.5.0-beta"  -- same as "## Version" in the manifest
+WDH.VERSION = "0.5.1-beta"  -- same as "## Version" in the manifest
 local CAT = WDH.Categories
 local WDH_STRINGS, WDH_SLOT_NAMES, WDH_CAT_NAMES = WDH.L, WDH.SLOT_NAMES, WDH.CAT_NAMES
 
