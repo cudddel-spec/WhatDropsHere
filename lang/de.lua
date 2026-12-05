@@ -180,7 +180,7 @@ Override(WDH_CAT_NAMES, {
     RECIPE          = "Rezept",
     COLLECTIBLE     = "Sammlungsstück",
     TREASURE_MAP    = "Schatzkarte",
-    SURVEY          = "Vermessungsbericht",
+    SURVEY          = "Fundbericht",
     TROPHY          = "Trophäe",
     CONTAINER       = "Behälter",
     MAT_SMITH       = "Schmiedematerial",

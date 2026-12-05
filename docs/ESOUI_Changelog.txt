@@ -1,6 +1,7 @@
 [size=4][b]0.5.1-beta[/b] (2026-12-05)[/size]
 [list]
 [*][b]Crafting writs:[/b] If an addon (e.g. SimpleDailyCraft) opened the reward boxes right after turning in a writ, their contents were recorded for the delivery crate ("Blacksmith Delivery" etc.). Interactions that open a dialog no longer count as loot sources. Boxes that an addon empties at once are now recorded under the name of the box just used from your inventory – the same as if you had opened them yourself. Thanks for the report!
+[*]Unidentified survey reports (since Update 47) now count as "Survey report" instead of "Other". Ones already recorded stay under "Other".
 [/list]
 
 [size=4][b]0.5.0-beta[/b] (2026-12-04)[/size]
@@ -44,6 +45,7 @@ First public beta.
 [b]0.5.1-beta[/b] (05.12.2026)
 [list]
 [*][b]Handwerksaufträge:[/b] Öffnete ein Addon (z. B. SimpleDailyCraft) die Belohnungspakete gleich nach der Abgabe, landete deren Inhalt bei der Lieferkiste („Schmiedelieferung“ usw.). Interaktionen, die einen Dialog öffnen, gelten nicht mehr als Beutequelle. Pakete, die ein Addon sofort leert, werden jetzt unter dem Namen des gerade im Inventar benutzten Pakets erfasst – wie von Hand geöffnete. Danke für die Rückmeldung!
+[*]Unidentifizierte Fundberichte (seit Update 47) zählen zur Kategorie „Fundbericht“ (bisher „Vermessungsbericht“) statt zu „Sonstiges“. Schon erfasste bleiben bei „Sonstiges“.
 [/list]
 
 [b]0.5.0-beta[/b] (04.12.2026)
